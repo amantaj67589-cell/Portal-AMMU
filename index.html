@@ -1,0 +1,310 @@
+<div
+  class="bg-[rgba(10,10,15,1)] text-[rgba(0,255,136,1)]"
+  id="component-container"
+>
+  <!-- comopnent start  -->
+  <style>
+    @keyframes bgShift {
+      0%,
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
+      50% {
+        transform: scale(1.1) rotate(180deg);
+      }
+    }
+
+    @keyframes gridMove {
+      0% {
+        transform: translate(0px, 0px);
+      }
+      100% {
+        transform: translate(50px, 50px);
+      }
+    }
+
+    @keyframes statusBlink {
+      0%,
+      60%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      30% {
+        opacity: 0.4;
+        transform: scale(0.9);
+      }
+    }
+
+    @keyframes statusBlink {
+      0%,
+      60%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      30% {
+        opacity: 0.4;
+        transform: scale(0.9);
+      }
+    }
+
+    @keyframes statusBlink {
+      0%,
+      60%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      30% {
+        opacity: 0.4;
+        transform: scale(0.9);
+      }
+    }
+
+    @keyframes terminalType {
+      100% {
+        opacity: 1;
+        transform: translateX(0px);
+      }
+    }
+
+    @keyframes terminalType {
+      100% {
+        opacity: 1;
+        transform: translateX(0px);
+      }
+    }
+
+    @keyframes terminalType {
+      100% {
+        opacity: 1;
+        transform: translateX(0px);
+      }
+    }
+
+    @keyframes terminalType {
+      100% {
+        opacity: 1;
+        transform: translateX(0px);
+      }
+    }
+  </style>
+  <div
+    class="relative min-h-screen overflow-x-hidden bg-[rgba(10,10,15,1)] text-[rgba(0,255,136,1)]"
+  >
+    <div
+      data-excompt-id="6082"
+      class="fixed inset-0 z-[1] animate-[20s_ease_0s_infinite_normal_none_running_bgShift] bg-[radial-gradient(circle_at_20%_80%,rgba(120,119,198,0.3)_0%,transparent_50%),radial-gradient(circle_at_80%_20%,rgba(255,119,198,0.3)_0%,transparent_50%),radial-gradient(circle_at_40%_40%,rgba(120,219,255,0.3)_0%,transparent_50%)]"
+    ></div>
+    <div
+      data-excompt-id="0967"
+      class="fixed inset-0 animate-[30s_linear_0s_infinite_normal_none_running_gridMove] z-[2] bg-[linear-gradient(rgba(0,255,136,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(0,255,136,0.05)_1px,transparent_1px)]"
+      style="background-size: 50px 50px"
+    ></div>
+
+    <div
+      class="[@media(max-width:768px)]:px-5 [@media(max-width:768px)]:py-10 relative z-10 mx-auto flex min-h-screen flex-col justify-center px-7 py-14 text-center max-w-[700px]"
+    >
+      <div class="mb-14">
+        <h1
+          class="mb-5 bg-clip-text text-5xl font-black will-change-transform animate-[3s_ease-in-out_0s_infinite_alternate_none_running_neonGlow,4s_ease_0s_infinite_normal_none_running_gradientShift] font-[Orbitron,monospace] tracking-[-2px]"
+          style="
+            background-size: 400% 400%;
+            -webkit-text-fill-color: transparent;
+            transform: translateZ(0px);
+            text-shadow:
+              rgb(0, 255, 136) 0px 0px 20px,
+              rgb(0, 255, 136) 0px 0px 40px;
+          "
+          >Krish Pluger</h1
+        >
+        <div
+          class="after:absolute after:-bottom-2 after:left-1/2 after:h-0.5 after:w-14 after:rounded-sm after:content-[''] after:animate-[2s_ease-in-out_0s_infinite_normal_none_running_pulseLine] after:bg-[linear-gradient(90deg,transparent,rgb(0,204,255),transparent)] relative mb-2.5 uppercase text-[rgba(0,204,255,1)] font-['Roboto_Mono',monospace] text-[17.6px] tracking-[4px]"
+          >CYBER ELITE | ACCESS DENIED</div
+        >
+      </div>
+
+      <div
+        class="before:absolute before:top-0 before:-left-full before:h-full before:w-full before:content-[''] before:animate-[3s_ease_0s_infinite_normal_none_running_terminalShine] before:bg-[linear-gradient(90deg,transparent,rgba(0,255,136,0.1),transparent)] relative mb-12 overflow-hidden rounded-2xl border p-9 bg-[rgba(10,10,15,0.9)] shadow-[rgba(0,0,0,0.5)_0px_25px_50px,rgba(0,255,136,0.2)_0px_1px_0px_inset] border-[rgba(0,255,136,0.3)]"
+        style="backdrop-filter: blur(20px)"
+      >
+        <div class="mb-6 flex justify-center gap-3">
+          <div
+            data-excompt-id="4891"
+            class="h-3.5 w-3.5 will-change-transform animate-[1.8s_ease_0s_infinite_normal_none_running_statusBlink] shadow-[currentcolor_0px_0px_10px] bg-[rgba(255,85,85,1)] rounded-[50%]"
+            style="transform: translateZ(0px)"
+          ></div>
+          <div
+            data-excompt-id="8924"
+            class="h-3.5 w-3.5 will-change-transform shadow-[currentcolor_0px_0px_10px] bg-[rgba(255,170,0,1)] rounded-[50%] animate-[1.8s_ease_0.4s_infinite_normal_none_running_statusBlink]"
+            style="transform: translateZ(0px)"
+          ></div>
+          <div
+            data-excompt-id="7867"
+            class="h-3.5 w-3.5 will-change-transform shadow-[currentcolor_0px_0px_10px] bg-[rgba(0,255,136,1)] rounded-[50%] animate-[1.8s_ease_0.8s_infinite_normal_none_running_statusBlink]"
+            style="transform: translateZ(0px)"
+          ></div>
+        </div>
+        <div
+          class="leading-7 font-['Roboto_Mono',monospace]"
+          style="text-shadow: rgba(0, 255, 136, 0.6) 0px 0px 8px"
+        >
+          <div
+            data-excompt-id="3402"
+            class="mb-2 opacity-0 animate-[0.8s_ease_0.2s_1_normal_forwards_running_terminalType]"
+            >&gt; KRISH-PLUGER@CYBER-NET:~$ whoami</div
+          >
+          <div
+            data-excompt-id="6953"
+            class="mb-2 opacity-0 animate-[0.8s_ease_0.6s_1_normal_forwards_running_terminalType]"
+            >&gt; root:hacker_elite [privileged]</div
+          >
+          <div
+            data-excompt-id="9495"
+            class="mb-2 opacity-0 animate-[0.8s_ease_1s_1_normal_forwards_running_terminalType]"
+            >&gt; network_scan() → 4 targets found</div
+          >
+          <div
+            data-excompt-id="2288"
+            class="mb-2 opacity-0 animate-[0.8s_ease_1.4s_1_normal_forwards_running_terminalType]"
+            >&gt; connection_status: SECURE | ACTIVE</div
+          >
+        </div>
+      </div>
+
+      <div
+        class="[@media(max-width:768px)]:gap-6 [@media(max-width:768px)]:grid-cols-[repeat(auto-fit,minmax(200px,1fr))] [@media(max-width:480px)]:grid-cols-[1fr] mt-5 grid gap-7 grid-cols-[repeat(auto-fit,minmax(240px,1fr))]"
+      >
+        <div
+          class="before:absolute before:inset-0 before:rounded-3xl before:opacity-0 before:content-[''] before:transition-[opacity] before:ease-[ease] before:duration-[0.4s] before:delay-[0s] before:z-[-1] before:bg-[linear-gradient(135deg,rgb(0,255,136),rgb(0,204,255))] hover:shadow-[rgba(0,255,136,0.25)_0px_30px_60px,rgba(0,204,255,0.3)_0px_0px_40px,rgba(255,255,255,0.1)_0px_1px_0px_inset] hover:border-[rgba(0,204,255,1)] relative cursor-pointer overflow-hidden rounded-3xl border px-6 py-9 will-change-transform bg-[rgba(0,255,136,0.06)] ease-[cubic-bezier(0.23,1,0.32,1)] duration-[0.4s] border-[rgba(0,255,136,0.2)]"
+          style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+        >
+          <i
+            class="before:content-[''] mb-5 block bg-clip-text duration-[0.3s] font-['Font_Awesome_6_Brands'] text-[51.2px] leading-[51.2px]"
+            style="
+              -webkit-font-smoothing: antialiased;
+              text-rendering: auto;
+              -webkit-text-fill-color: transparent;
+              filter: drop-shadow(currentcolor 0px 0px 15px);
+            "
+          ></i>
+          <div
+            class="mb-4 bg-clip-text text-2xl font-bold tracking-widest font-[Orbitron,monospace]"
+            style="-webkit-text-fill-color: transparent"
+            >@k7xie</div
+          >
+          <a
+            href="https://instagram.com/k7xie"
+            target="_blank"
+            class="hover:text-white hover:bg-[rgba(0,204,255,0.15)] hover:shadow-[rgba(0,204,255,0.3)_0px_10px_30px] hover:border-[rgba(0,204,255,1)] inline-flex items-center gap-2 border px-6 py-3 font-medium uppercase tracking-wider will-change-transform text-[rgba(0,204,255,1)] duration-[0.3s] font-['Roboto_Mono',monospace] text-[15.2px] border-[rgba(0,204,255,0.4)] rounded-[50px]"
+            style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+          >
+            <i
+              class="before:content-[''] block font-black leading-4 font-['Font_Awesome_6_Free']"
+              style="-webkit-font-smoothing: antialiased; text-rendering: auto"
+            ></i>
+            Instagram
+          </a>
+        </div>
+
+        <div
+          class="before:absolute before:inset-0 before:rounded-3xl before:opacity-0 before:content-[''] before:transition-[opacity] before:ease-[ease] before:duration-[0.4s] before:delay-[0s] before:z-[-1] before:bg-[linear-gradient(135deg,rgb(0,255,136),rgb(0,204,255))] hover:shadow-[rgba(0,255,136,0.25)_0px_30px_60px,rgba(0,204,255,0.3)_0px_0px_40px,rgba(255,255,255,0.1)_0px_1px_0px_inset] hover:border-[rgba(0,204,255,1)] relative cursor-pointer overflow-hidden rounded-3xl border px-6 py-9 will-change-transform bg-[rgba(0,255,136,0.06)] ease-[cubic-bezier(0.23,1,0.32,1)] duration-[0.4s] border-[rgba(0,255,136,0.2)]"
+          style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+        >
+          <i
+            class="before:content-[''] mb-5 block bg-clip-text duration-[0.3s] font-['Font_Awesome_6_Brands'] text-[51.2px] leading-[51.2px]"
+            style="
+              -webkit-font-smoothing: antialiased;
+              text-rendering: auto;
+              -webkit-text-fill-color: transparent;
+              filter: drop-shadow(currentcolor 0px 0px 15px);
+            "
+          ></i>
+          <div
+            class="mb-4 bg-clip-text text-2xl font-bold tracking-widest font-[Orbitron,monospace]"
+            style="-webkit-text-fill-color: transparent"
+            >@Krish_Zi</div
+          >
+          <a
+            href="https://t.me/Krish_Zi"
+            target="_blank"
+            class="hover:text-white hover:bg-[rgba(0,204,255,0.15)] hover:shadow-[rgba(0,204,255,0.3)_0px_10px_30px] hover:border-[rgba(0,204,255,1)] inline-flex items-center gap-2 border px-6 py-3 font-medium uppercase tracking-wider will-change-transform text-[rgba(0,204,255,1)] duration-[0.3s] font-['Roboto_Mono',monospace] text-[15.2px] border-[rgba(0,204,255,0.4)] rounded-[50px]"
+            style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+          >
+            <i
+              class="before:content-[''] block font-black leading-4 font-['Font_Awesome_6_Free']"
+              style="-webkit-font-smoothing: antialiased; text-rendering: auto"
+            ></i>
+            Telegram
+          </a>
+        </div>
+
+        <div
+          class="before:absolute before:inset-0 before:rounded-3xl before:opacity-0 before:content-[''] before:transition-[opacity] before:ease-[ease] before:duration-[0.4s] before:delay-[0s] before:z-[-1] before:bg-[linear-gradient(135deg,rgb(0,255,136),rgb(0,204,255))] hover:shadow-[rgba(0,255,136,0.25)_0px_30px_60px,rgba(0,204,255,0.3)_0px_0px_40px,rgba(255,255,255,0.1)_0px_1px_0px_inset] hover:border-[rgba(0,204,255,1)] relative cursor-pointer overflow-hidden rounded-3xl border px-6 py-9 will-change-transform bg-[rgba(0,255,136,0.06)] ease-[cubic-bezier(0.23,1,0.32,1)] duration-[0.4s] border-[rgba(0,255,136,0.2)]"
+          style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+        >
+          <i
+            class="before:content-[''] mb-5 block bg-clip-text duration-[0.3s] font-['Font_Awesome_6_Brands'] text-[51.2px] leading-[51.2px]"
+            style="
+              -webkit-font-smoothing: antialiased;
+              text-rendering: auto;
+              -webkit-text-fill-color: transparent;
+              filter: drop-shadow(currentcolor 0px 0px 15px);
+            "
+          ></i>
+          <div
+            class="mb-4 bg-clip-text text-2xl font-bold tracking-widest font-[Orbitron,monospace]"
+            style="-webkit-text-fill-color: transparent"
+            >@Krish_Portal</div
+          >
+          <a
+            href="https://t.me/Krish_Portal"
+            target="_blank"
+            class="hover:text-white hover:bg-[rgba(0,204,255,0.15)] hover:shadow-[rgba(0,204,255,0.3)_0px_10px_30px] hover:border-[rgba(0,204,255,1)] inline-flex items-center gap-2 border px-6 py-3 font-medium uppercase tracking-wider will-change-transform text-[rgba(0,204,255,1)] duration-[0.3s] font-['Roboto_Mono',monospace] text-[15.2px] border-[rgba(0,204,255,0.4)] rounded-[50px]"
+            style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+          >
+            <i
+              class="before:content-[''] block font-black leading-4 font-['Font_Awesome_6_Free']"
+              style="-webkit-font-smoothing: antialiased; text-rendering: auto"
+            ></i>
+            Channel
+          </a>
+        </div>
+
+        <div
+          class="before:absolute before:inset-0 before:rounded-3xl before:opacity-0 before:content-[''] before:transition-[opacity] before:ease-[ease] before:duration-[0.4s] before:delay-[0s] before:z-[-1] before:bg-[linear-gradient(135deg,rgb(0,255,136),rgb(0,204,255))] hover:shadow-[rgba(0,255,136,0.25)_0px_30px_60px,rgba(0,204,255,0.3)_0px_0px_40px,rgba(255,255,255,0.1)_0px_1px_0px_inset] hover:border-[rgba(0,204,255,1)] relative cursor-pointer overflow-hidden rounded-3xl border px-6 py-9 will-change-transform bg-[rgba(0,255,136,0.06)] ease-[cubic-bezier(0.23,1,0.32,1)] duration-[0.4s] border-[rgba(0,255,136,0.2)]"
+          style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+        >
+          <i
+            class="before:content-[''] mb-5 block bg-clip-text duration-[0.3s] font-['Font_Awesome_6_Brands'] text-[51.2px] leading-[51.2px]"
+            style="
+              -webkit-font-smoothing: antialiased;
+              text-rendering: auto;
+              -webkit-text-fill-color: transparent;
+              filter: drop-shadow(currentcolor 0px 0px 15px);
+            "
+          ></i>
+          <div
+            class="mb-4 bg-clip-text text-2xl font-bold tracking-widest font-[Orbitron,monospace]"
+            style="-webkit-text-fill-color: transparent"
+            >+1 (431) 440-8478</div
+          >
+          <a
+            href="https://wa.me/14314408478"
+            target="_blank"
+            class="hover:text-white hover:bg-[rgba(0,204,255,0.15)] hover:shadow-[rgba(0,204,255,0.3)_0px_10px_30px] hover:border-[rgba(0,204,255,1)] inline-flex items-center gap-2 border px-6 py-3 font-medium uppercase tracking-wider will-change-transform text-[rgba(0,204,255,1)] duration-[0.3s] font-['Roboto_Mono',monospace] text-[15.2px] border-[rgba(0,204,255,0.4)] rounded-[50px]"
+            style="backdrop-filter: blur(10px); transform: translateZ(0px)"
+          >
+            <i
+              class="before:content-[''] block font-black leading-4 font-['Font_Awesome_6_Free']"
+              style="-webkit-font-smoothing: antialiased; text-rendering: auto"
+            ></i>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- comopnent end  -->
+</div>
